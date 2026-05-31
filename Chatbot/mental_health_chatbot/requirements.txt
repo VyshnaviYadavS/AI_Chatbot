@@ -1,0 +1,6 @@
+nltk
+textblob
+SpeechRecognition
+pyttsx3
+# Optional voice input support on Windows:
+# pip install pipwin && pipwin install pyaudio

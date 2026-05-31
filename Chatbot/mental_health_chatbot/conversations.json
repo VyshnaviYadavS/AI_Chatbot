@@ -1,0 +1,90 @@
+{
+  "user_name": "Feeling Sad",
+  "last_mood": "sad",
+  "recent_context": [
+    "i am feeling under the weather today, worried about stuff",
+    "A calm moment and some compassionate self-talk may help you feel steadier. You deserve support and compassion. Take a moment to breathe, then tell me what helps you feel safer.",
+    "I'm feeling sad.",
+    "Nice to meet you, Feeling Sad. I'm MindMate and I'm here to support your wellbeing.",
+    "I am worried about my exams",
+    "Study break reminder: Take a short walk outside and notice how your body feels. Anxiety can be exhausting. Let's focus on comfort and grounding. Take a moment to breathe, then tell me what helps you feel safer.",
+    "I tried but still unable to manage",
+    "I'm sorry you're feeling down. It's okay to take your time and care for yourself. You are capable.",
+    "i have love failer .i am so depressed so give me some advice",
+    "Sad moments can feel heavy, but you are not alone with them."
+  ],
+  "conversations": [
+    {
+      "sender": "user",
+      "message": "I'm feeling sad.",
+      "timestamp": "2026-05-22 20:53:01",
+      "mood": ""
+    },
+    {
+      "sender": "bot",
+      "message": "Nice to meet you, Feeling Sad. I'm MindMate and I'm here to support your wellbeing.",
+      "timestamp": "2026-05-22 20:53:02",
+      "mood": "happy"
+    },
+    {
+      "sender": "user",
+      "message": "i am feeling under the weather today, worried about stuff",
+      "timestamp": "2026-05-22 20:53:26",
+      "mood": ""
+    },
+    {
+      "sender": "bot",
+      "message": "A calm moment and some compassionate self-talk may help you feel steadier. You deserve support and compassion. Take a moment to breathe, then tell me what helps you feel safer.",
+      "timestamp": "2026-05-22 20:53:27",
+      "mood": "anxious"
+    },
+    {
+      "sender": "user",
+      "message": "I'm feeling sad.",
+      "timestamp": "2026-05-27 15:27:12",
+      "mood": ""
+    },
+    {
+      "sender": "bot",
+      "message": "Nice to meet you, Feeling Sad. I'm MindMate and I'm here to support your wellbeing.",
+      "timestamp": "2026-05-27 15:27:13",
+      "mood": "happy"
+    },
+    {
+      "sender": "user",
+      "message": "I am worried about my exams",
+      "timestamp": "2026-05-27 15:27:48",
+      "mood": ""
+    },
+    {
+      "sender": "bot",
+      "message": "Study break reminder: Take a short walk outside and notice how your body feels. Anxiety can be exhausting. Let's focus on comfort and grounding. Take a moment to breathe, then tell me what helps you feel safer.",
+      "timestamp": "2026-05-27 15:27:49",
+      "mood": "anxious"
+    },
+    {
+      "sender": "user",
+      "message": "I tried but still unable to manage",
+      "timestamp": "2026-05-27 15:28:11",
+      "mood": ""
+    },
+    {
+      "sender": "bot",
+      "message": "I'm sorry you're feeling down. It's okay to take your time and care for yourself. You are capable.",
+      "timestamp": "2026-05-27 15:28:12",
+      "mood": "sad"
+    },
+    {
+      "sender": "user",
+      "message": "i have love failer .i am so depressed so give me some advice",
+      "timestamp": "2026-05-27 15:32:51",
+      "mood": ""
+    },
+    {
+      "sender": "bot",
+      "message": "Sad moments can feel heavy, but you are not alone with them.",
+      "timestamp": "2026-05-27 15:32:52",
+      "mood": "sad"
+    }
+  ]
+}
